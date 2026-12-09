@@ -61,7 +61,8 @@ try {
   if (existsSync('.local/stop-request')) unlinkSync('.local/stop-request');
   stopPoll = setInterval(() => { if (existsSync('.local/stop-request')) stop(); }, 500);
 } catch (error) {
-  console.error('Не удалось запустить вики:', error.message);
+  const details = error instanceof Error ? error.stack || error.message : String(error ?? 'Причина не была передана обработчику запуска.');
+  console.error('Не удалось запустить вики:', details);
   try { await pg.stop(); } catch {}
-  process.exit(1);
+  process.exitCode = 1;
 }
