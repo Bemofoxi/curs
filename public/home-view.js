@@ -1,0 +1,28 @@
+import {pageCount} from './library.js';
+
+export function renderHomeView({state,main,breadcrumb,escape:e,art}) {
+  document.title='OneShot Wiki — главная';
+  const count=slug=>state.allItems.filter(a=>a.category.slug===slug).length;
+  const links=rows=>rows.map(([slug,title])=>`<a href="/article/${slug}">${e(title)}</a>`).join('');
+  const faces=['niko','prophetbot','silver','rowbot','alula','calamus','lamplighter','kip'].map(slug=>state.items.find(a=>a.slug===slug)).filter(Boolean);
+  const routes=[
+    {key:'barrens',image:'scene-0.jpg',slug:'guide-barrens',name:'Пустошь',text:'Аванпост, фабрика и переправа',links:[['battery','Зарядить батарею'],['factory-puzzle','Пять ламп'],['rowbot','Починить лодочника']]},
+    {key:'glen',image:'scene-4.jpg',slug:'guide-glen',name:'Долина',text:'Лес, руины и жители деревни',links:[['alula-puzzle','Найти Алулу'],['ram-puzzle','Расставить баранов'],['maize-quest','Помочь Мэйз']]},
+    {key:'refuge',image:'scene-3.jpg',slug:'guide-refuge',name:'Убежище',text:'Городские крыши, кафе и библиотека',links:[['elevator-puzzle','Запустить лифт'],['camera-puzzle','Сделать фотографию'],['guide-tower','Добраться до Башни']]},
+  ];
+  main.innerHTML=`${breadcrumb('Главная страница')}<div class="portal-title"><img src="/assets/sun.svg" alt="" width="22" height="30"><h1>OneShot Wiki</h1><span>${pageCount(state.allItems.length)}</span></div>
+  <p class="portal-intro">Русская вики по OneShot: прохождение, персонажи, предметы и история мира. Основная игра, Solstice и различия изданий. <a href="/about">Об этой вики</a></p>
+  <div class="portal-columns"><div class="portal-main">
+    <section class="portal-section"><h2 class="window-heading">Первое путешествие</h2><div class="first-visit"><img src="/assets/niko_speak.png" alt="Нико" width="72" height="72"><div><a class="first-link" href="/article/first-steps">Только проснулись в тёмной комнате?</a><p>Начните здесь. Подсказки отделены от решений, а сюжетные подробности можно открыть позже.</p><div class="text-links">${links([['starting-house','Выбраться из дома'],['settings-and-controls','Управление'],['saving-and-sleep','Сохранения и сон']])}</div></div></div></section>
+    <section class="portal-section"><div class="portal-section-title"><h2 class="window-heading">Прохождение по регионам</h2><a href="/map">Схема мира</a></div><div class="route-directory">${routes.map(r=>`<div class="route-row ${r.key}"><a class="route-picture" href="/region/${r.key}" aria-label="${r.name}: все страницы"><img src="/assets/${r.image}" alt="${r.name}" width="120" height="90" loading="lazy"></a><div class="route-copy"><a class="route-name" href="/article/${r.slug}">${r.name}</a><span>${r.text}</span><div class="route-links">${links(r.links)}</div></div></div>`).join('')}</div></section>
+    <section class="portal-section"><div class="portal-section-title"><h2 class="window-heading">Персонажи</h2><a href="/category/characters">Все ${count('characters')}</a></div><div class="portrait-register">${faces.map(a=>`<a href="/article/${a.slug}">${art(a)}<span>${e(a.title)}</span></a>`).join('')}</div></section>
+    <div class="portal-pair"><section class="portal-section"><h2 class="window-heading">Предметы и загадки</h2><div class="plain-link-list">${links([['sun','Солнце'],['journal','Странный журнал'],['safe-puzzle','Код сейфа'],['camera-puzzle','Порядок линз']])}<a href="/recipes">Сочетания предметов</a><a href="/factory-helper">Помощник пяти ламп</a></div></section><section class="portal-section"><h2 class="window-heading">Вокруг истории</h2><div class="plain-link-list">${links([['editions','Чем отличаются издания'],['achievements','Достижения'],['music-and-soundtrack','Музыка OneShot'],['secret-ram-club','Клуб баранов'],['wme-collectibles','Коллекции WME'],['pancake-episode','The Pancake Episode']])}</div></section></div>
+    <section class="solstice-entry"><div class="solstice-symbol" aria-hidden="true">✤</div><div><h2>Solstice</h2><p>После первого финала история продолжается. Условия начала, новый маршрут и разбор событий собраны отдельно.</p><div class="text-links">${links([['solstice-start','Как начать'],['solstice','Прохождение Solstice'],['endings','Финалы игры']])}</div></div><span class="spoiler-badge">СПОЙЛЕРЫ</span></section>
+  </div><aside class="portal-rail">
+    <section class="portal-section"><h2 class="window-heading">Разделы вики</h2><div class="section-index">${state.categories.map(c=>`<a href="/category/${c.slug}"><span>${e(c.name)}</span><small>${count(c.slug)}</small></a>`).join('')}<a href="/all"><span>Полный указатель</span><small>${state.allItems.length}</small></a></div></section>
+    <section class="niko-message"><img src="/assets/niko.png" alt="Нико" width="60" height="60"><div><h2>О спойлерах</h2><p>${state.spoilers?'Сюжетные подробности открыты. Их можно скрыть тем же переключателем.':'Сюжетные подробности скрыты. Решение отдельной загадки можно раскрыть прямо в статье.'}</p><button class="text-button" data-action="toggle-spoilers">${state.spoilers?'Скрыть спойлеры':'Разрешить спойлеры'}</button></div></section>
+    <section class="portal-section"><h2 class="window-heading">Ваши страницы</h2><div class="section-index"><a href="/bookmarks"><span>Закладки</span><small>${state.saved.size}</small></a><a href="/history"><span>Прочитанное</span><small>${state.read.size}</small></a></div></section>
+    <section class="portal-section edition-register"><h2 class="window-heading">Издания</h2>${links([['oneshot-2014','Оригинал · 2014'],['oneshot-2016','Ремейк · 2016'],['world-machine-edition','World Machine Edition']])}</section>
+    <p class="portal-footnote">Нашли неточность? Напишите в обсуждении статьи. Источники приведены под текстом.</p>
+  </aside></div>`;
+}

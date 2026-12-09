@@ -1,0 +1,2009 @@
+{
+  "date": "2026-12-02",
+  "articles": 129,
+  "words": 15038,
+  "sources": 123,
+  "recipes": 21,
+  "categories": [
+    {
+      "slug": "characters",
+      "name": "Персонажи",
+      "total": 32,
+      "spoilers": 4
+    },
+    {
+      "slug": "locations",
+      "name": "Мир и локации",
+      "total": 6,
+      "spoilers": 0
+    },
+    {
+      "slug": "items",
+      "name": "Предметы",
+      "total": 43,
+      "spoilers": 5
+    },
+    {
+      "slug": "guides",
+      "name": "Прохождение",
+      "total": 19,
+      "spoilers": 6
+    },
+    {
+      "slug": "story",
+      "name": "Сюжет и Solstice",
+      "total": 8,
+      "spoilers": 8
+    },
+    {
+      "slug": "mechanics",
+      "name": "Механики и мир",
+      "total": 9,
+      "spoilers": 3
+    },
+    {
+      "slug": "achievements",
+      "name": "Достижения",
+      "total": 3,
+      "spoilers": 1
+    },
+    {
+      "slug": "versions",
+      "name": "Версии игры",
+      "total": 5,
+      "spoilers": 0
+    },
+    {
+      "slug": "secrets",
+      "name": "Секреты",
+      "total": 2,
+      "spoilers": 1
+    },
+    {
+      "slug": "music",
+      "name": "Музыка",
+      "total": 2,
+      "spoilers": 0
+    }
+  ],
+  "bibliography": [
+    {
+      "url": "https://9puz.com/2595-oneshot-guide/",
+      "title": "9Puz — Solstice Refuge"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OneShot",
+      "title": "OneShot — Plot"
+    },
+    {
+      "url": "https://futurecatgames.itch.io/oneshot-pancake-episode",
+      "title": "Future Cat Games — The Pancake Episode"
+    },
+    {
+      "url": "https://gemelog.jp/en/games/oneshot/solstice/",
+      "title": "gemelog — Three portals"
+    },
+    {
+      "url": "https://gemelog.jp/en/games/oneshot/walkthrough/",
+      "title": "Gemelog · first-playthrough guide"
+    },
+    {
+      "url": "https://gist.github.com/rkevin-arch/77fc4949ae5ccd407c372251ddcfb279",
+      "title": "Разбор задачи пяти ламп"
+    },
+    {
+      "url": "https://hunternet93.github.io/OneShot-Dialog-Transcript/dialog.html",
+      "title": "OneShot Dialog Transcript — финальные сцены"
+    },
+    {
+      "url": "https://irohakaede.seesaa.net/article/460723394.html",
+      "title": "Японское прохождение · проверка пяти ламп"
+    },
+    {
+      "url": "https://media.gdcvault.com/gdc2019/GameNarrativeReview/Kleinman_Erica-Paper.pdf",
+      "title": "Erica Kleinman — OneShot Narrative Review"
+    },
+    {
+      "url": "https://nightmargin.bandcamp.com/album/oneshot-ost",
+      "title": "Nightmargin — OneShot OST"
+    },
+    {
+      "url": "https://oneshot.fandom.com/ru/wiki/Предметы",
+      "title": "OneShot Вики — Предметы, неиспользованные секаторы"
+    },
+    {
+      "url": "https://oneshot.fandom.com/wiki/Miscellaneous_NPCs",
+      "title": "OneShot Wiki / Fandom · Roomba"
+    },
+    {
+      "url": "https://oneshot.fandom.com/wiki/Refuge",
+      "title": "OneShot Wiki / Fandom — Refuge (2014)"
+    },
+    {
+      "url": "https://oneshot.fandom.com/wiki/Solstice",
+      "title": "OneShot Wiki / Fandom — Solstice"
+    },
+    {
+      "url": "https://oneshot.fandom.com/wiki/Watcher",
+      "title": "OneShot Wiki / Fandom · Watcher"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Achievements",
+      "title": "OneShot Wiki — Achievements"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Amber",
+      "title": "OneShot Wiki — Amber"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Basement_key",
+      "title": "OneShot Wiki — Basement key"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Battery",
+      "title": "OneShot Wiki — Battery"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Bird_people",
+      "title": "OneShot Wiki · Bird people"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Bookbot",
+      "title": "OneShot Wiki · Bookbot"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Boots",
+      "title": "OneShot Wiki — Boots"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Bottle",
+      "title": "OneShot Wiki — Bottle"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Branch",
+      "title": "OneShot Wiki — Branch"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Button",
+      "title": "OneShot Wiki — Button"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Calamus",
+      "title": "OneShot Wiki · Calamus"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Camera",
+      "title": "OneShot Wiki — Camera"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Category:Bird_people",
+      "title": "OneShot Wiki · Category:Bird people"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Category:Item_files",
+      "title": "OneShot Wiki — каталог файлов предметов"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Cedric",
+      "title": "OneShot Wiki · Cedric"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Clover",
+      "title": "OneShot Wiki — Clover"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Clover_application",
+      "title": "OneShot Wiki — Clover application"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Collectibles",
+      "title": "OneShot Wiki — Collectibles"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Crowbar",
+      "title": "OneShot Wiki — Crowbar"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Dirt",
+      "title": "OneShot Wiki — Dirt"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Endings",
+      "title": "OneShot Wiki — Endings"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Fast_travel",
+      "title": "OneShot Wiki — Fast travel"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Feather",
+      "title": "OneShot Wiki — Feather"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Gas_mask",
+      "title": "OneShot Wiki — Gas mask"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/George",
+      "title": "OneShot Wiki — George"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Glen",
+      "title": "OneShot Wiki · Glen"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Glen_minor_NPCs",
+      "title": "OneShot Wiki · Glen minor NPCs"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Guardians",
+      "title": "OneShot Wiki · Guardians"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Ink_bottle",
+      "title": "OneShot Wiki — Ink bottle"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Items",
+      "title": "OneShot Wiki — Items"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Journal",
+      "title": "OneShot Wiki — Journal"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Kelvin",
+      "title": "OneShot Wiki · Kelvin"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Kip",
+      "title": "OneShot Wiki · Kip"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Lamplighter",
+      "title": "OneShot Wiki · Lamplighter"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Leitmotifs",
+      "title": "OneShot Wiki — Leitmotifs"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Lens_(Refuge)",
+      "title": "OneShot Wiki — Lens (Refuge)"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Library_card",
+      "title": "OneShot Wiki — Library card"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Lightbulb",
+      "title": "OneShot Wiki — Lightbulb"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Ling",
+      "title": "OneShot Wiki · Ling"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Magpie",
+      "title": "OneShot Wiki · Magpie"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Maize",
+      "title": "OneShot Wiki · Maize"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Mason",
+      "title": "OneShot Wiki · Mason"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Memory_disk",
+      "title": "OneShot Wiki — Memory disk"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Memory_mode",
+      "title": "OneShot Wiki — Memory mode"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Music_box_(item)",
+      "title": "OneShot Wiki — Music box (item)"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/New_game_plus",
+      "title": "OneShot Wiki — New Game Plus"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Niko",
+      "title": "OneShot Wiki · Niko"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Niko%27s_mom",
+      "title": "OneShot Wiki · Niko%27s mom"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Novelty_T-shirt",
+      "title": "OneShot Wiki — Novelty T-shirt"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/OneShot",
+      "title": "OneShot Wiki — OneShot"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Oneshot_(2014)",
+      "title": "OneShot Wiki — Oneshot (2014)"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/OneShot_(2016)",
+      "title": "OneShot Wiki — OneShot (2016)"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/OneShot_(World_Machine_Edition)",
+      "title": "OneShot Wiki — WME collections"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Pancake_Recipe",
+      "title": "OneShot Wiki — Pancake Recipe"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Penguin",
+      "title": "OneShot Wiki · Penguin"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Phosphor",
+      "title": "OneShot Wiki — Phosphor"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Photo_of_Niko",
+      "title": "OneShot Wiki — Photo of Niko"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Player",
+      "title": "OneShot Wiki · Player"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Prophet",
+      "title": "OneShot Wiki · Prophet"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Prophetbot",
+      "title": "OneShot Wiki · Prophetbot"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Prototype",
+      "title": "OneShot Wiki · Prototype"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Refuge",
+      "title": "OneShot Wiki · Refuge"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Refuge_minor_NPCs",
+      "title": "OneShot Wiki · Refuge minor NPCs"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Robots",
+      "title": "OneShot Wiki — Robots"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Rowbot",
+      "title": "OneShot Wiki · Rowbot"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Rubber_gloves",
+      "title": "OneShot Wiki — Rubber gloves"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Rue",
+      "title": "OneShot Wiki · Rue"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Screwdriver",
+      "title": "OneShot Wiki — Screwdriver"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Seed",
+      "title": "OneShot Wiki — Seed"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Settings",
+      "title": "OneShot Wiki — Settings"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Shepherd",
+      "title": "OneShot Wiki · Shepherd"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Silver",
+      "title": "OneShot Wiki · Silver"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Solstice",
+      "title": "OneShot Wiki — Solstice"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Soundtrack",
+      "title": "OneShot Wiki — Soundtrack"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Sponge",
+      "title": "OneShot Wiki — Sponge"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Squares",
+      "title": "OneShot Wiki — Squares"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Starting_house",
+      "title": "OneShot Wiki · Starting house"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Syringe",
+      "title": "OneShot Wiki — Syringe"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Television_remote",
+      "title": "OneShot Wiki — Television remote"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/The_Author",
+      "title": "OneShot Wiki · The Author"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/The_Barrens",
+      "title": "OneShot Wiki · Barrens"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/The_World_Machine",
+      "title": "OneShot Wiki — Entity / The World Machine"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Tower",
+      "title": "OneShot Wiki · Tower"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Tube",
+      "title": "OneShot Wiki — Tube"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Water_pill",
+      "title": "OneShot Wiki — Water pill"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Weird_film",
+      "title": "OneShot Wiki — Weird film"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/Wool",
+      "title": "OneShot Wiki — Wool"
+    },
+    {
+      "url": "https://oneshot.wiki.gg/wiki/World",
+      "title": "OneShot Wiki · World"
+    },
+    {
+      "url": "https://steamcommunity.com/app/420530/discussions/0/4034727918502570890/",
+      "title": "Ответ разработчика GIR · нужный полуостров"
+    },
+    {
+      "url": "https://steamcommunity.com/app/420530/discussions/1/1652169858542282778/",
+      "title": "Steam · пояснение разработчика о перемещении окна"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1134657947",
+      "title": "Steam · Walkthrough, Refuge Part II"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2816536310",
+      "title": "OneShot — All Endings"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3233413085",
+      "title": "OneShot — Bed List"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3340817742",
+      "title": "All Collectible Locations — WME"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3341278483",
+      "title": "You Only Have OneShot — WME achievement guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=816553060",
+      "title": "Steam · Achievement Guide, Rebirth"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=816687072",
+      "title": "Steam · Walkthrough, раздел Barrens"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=818111582",
+      "title": "You Only Have OneShot — Solstice, Glen"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=921477589",
+      "title": "Steam Community — Secrets of OneShot"
+    },
+    {
+      "url": "https://store.steampowered.com/app/2915460/OneShot_World_Machine_Edition/",
+      "title": "World Machine Edition — официальная страница Steam"
+    },
+    {
+      "url": "https://store.steampowered.com/app/420530/OneShot/",
+      "title": "OneShot — официальная страница"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/Beginning",
+      "title": "Neoseeker · Beginning"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/Solstice",
+      "title": "Neoseeker — Solstice: memory board"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/TheBarrens",
+      "title": "Neoseeker · The Barrens"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/TheGlen",
+      "title": "Neoseeker · The Glen"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/TheRefuge",
+      "title": "Neoseeker · The Refuge"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/TheRefugeSurface",
+      "title": "Neoseeker · The Refuge Surface"
+    },
+    {
+      "url": "https://www.neoseeker.com/oneshot-2016/walkthrough/TheTower",
+      "title": "Neoseeker · The Tower"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "niko",
+      "title": "Нико",
+      "category": "characters",
+      "region": "world",
+      "spoiler": false,
+      "words": 166,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Niko"
+      ]
+    },
+    {
+      "slug": "player",
+      "title": "Игрок",
+      "category": "characters",
+      "region": "world",
+      "spoiler": false,
+      "words": 145,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Player"
+      ]
+    },
+    {
+      "slug": "prophetbot",
+      "title": "Пророкобот",
+      "category": "characters",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 127,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Prophetbot"
+      ]
+    },
+    {
+      "slug": "silver",
+      "title": "Сильвер",
+      "category": "characters",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 136,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Silver"
+      ]
+    },
+    {
+      "slug": "rowbot",
+      "title": "Лодочник",
+      "category": "characters",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 156,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Rowbot"
+      ]
+    },
+    {
+      "slug": "alula",
+      "title": "Алула",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 130,
+      "sources": [
+        "https://hunternet93.github.io/OneShot-Dialog-Transcript/dialog.html"
+      ]
+    },
+    {
+      "slug": "calamus",
+      "title": "Каламус",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 123,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Calamus"
+      ]
+    },
+    {
+      "slug": "maize",
+      "title": "Мэйз",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 148,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Maize"
+      ]
+    },
+    {
+      "slug": "magpie",
+      "title": "Мэгпай",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 142,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Magpie"
+      ]
+    },
+    {
+      "slug": "shepherd",
+      "title": "Пастушка",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 121,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Shepherd"
+      ]
+    },
+    {
+      "slug": "lamplighter",
+      "title": "Фонарщик",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 146,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Lamplighter"
+      ]
+    },
+    {
+      "slug": "watcher",
+      "title": "Наблюдательница",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 150,
+      "sources": [
+        "https://oneshot.fandom.com/wiki/Watcher"
+      ]
+    },
+    {
+      "slug": "ling",
+      "title": "Линг",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 147,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Ling"
+      ]
+    },
+    {
+      "slug": "mason",
+      "title": "Мэйсон",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 150,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Mason"
+      ]
+    },
+    {
+      "slug": "kelvin",
+      "title": "Кельвин",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 138,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Kelvin"
+      ]
+    },
+    {
+      "slug": "kip",
+      "title": "Кип Сильверпоинт",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 122,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Kip"
+      ]
+    },
+    {
+      "slug": "bookbot",
+      "title": "Букбот",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 145,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Bookbot"
+      ]
+    },
+    {
+      "slug": "george",
+      "title": "Джордж",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 170,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/George"
+      ]
+    },
+    {
+      "slug": "prototype",
+      "title": "Прототип",
+      "category": "characters",
+      "region": "barrens",
+      "spoiler": true,
+      "words": 109,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Prototype"
+      ]
+    },
+    {
+      "slug": "cedric",
+      "title": "Седрик",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": true,
+      "words": 131,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Cedric"
+      ]
+    },
+    {
+      "slug": "rue",
+      "title": "Рю",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": true,
+      "words": 121,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Rue"
+      ]
+    },
+    {
+      "slug": "the-author",
+      "title": "Автор",
+      "category": "characters",
+      "region": "world",
+      "spoiler": true,
+      "words": 153,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/The_Author"
+      ]
+    },
+    {
+      "slug": "nikos-mom",
+      "title": "Мама Нико",
+      "category": "characters",
+      "region": "world",
+      "spoiler": false,
+      "words": 140,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Niko%27s_mom"
+      ]
+    },
+    {
+      "slug": "prophet",
+      "title": "Пророчица",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 133,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Prophet"
+      ]
+    },
+    {
+      "slug": "rachis",
+      "title": "Рахис",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 61,
+      "sources": [
+        "https://oneshot.fandom.com/wiki/Miscellaneous_NPCs"
+      ]
+    },
+    {
+      "slug": "penguin",
+      "title": "Пингвин",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 158,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Penguin"
+      ]
+    },
+    {
+      "slug": "roomba",
+      "title": "Робот-пылесос",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 87,
+      "sources": [
+        "https://oneshot.fandom.com/wiki/Miscellaneous_NPCs",
+        "https://oneshot.wiki.gg/wiki/Achievements"
+      ]
+    },
+    {
+      "slug": "guardians",
+      "title": "Стражи",
+      "category": "characters",
+      "region": "world",
+      "spoiler": false,
+      "words": 142,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Guardians"
+      ]
+    },
+    {
+      "slug": "robots",
+      "title": "Роботы мира",
+      "category": "characters",
+      "region": "world",
+      "spoiler": false,
+      "words": 29,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Robots"
+      ]
+    },
+    {
+      "slug": "bird-people",
+      "title": "Птицеподобные жители",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 105,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Bird_people",
+        "https://oneshot.wiki.gg/wiki/Category:Bird_people"
+      ]
+    },
+    {
+      "slug": "glen-residents",
+      "title": "Жители Долины",
+      "category": "characters",
+      "region": "glen",
+      "spoiler": false,
+      "words": 147,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Glen_minor_NPCs"
+      ]
+    },
+    {
+      "slug": "refuge-residents",
+      "title": "Жители Убежища",
+      "category": "characters",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 142,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Refuge_minor_NPCs"
+      ]
+    },
+    {
+      "slug": "sun",
+      "title": "Солнце",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 95,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Lightbulb"
+      ]
+    },
+    {
+      "slug": "television-remote",
+      "title": "Телевизионный пульт",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 104,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Television_remote"
+      ]
+    },
+    {
+      "slug": "bottles",
+      "title": "Бутылка и её содержимое",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 140,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Bottle"
+      ]
+    },
+    {
+      "slug": "branch",
+      "title": "Ветка и факел",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 114,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Branch"
+      ]
+    },
+    {
+      "slug": "basement-key",
+      "title": "Ключ от подвала",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 78,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Basement_key"
+      ]
+    },
+    {
+      "slug": "camera",
+      "title": "Сломанная камера",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 72,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Camera"
+      ]
+    },
+    {
+      "slug": "screwdriver",
+      "title": "Отвёртка",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 64,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Screwdriver"
+      ]
+    },
+    {
+      "slug": "lens",
+      "title": "Стеклянная линза",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 52,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Camera",
+        "https://oneshot.wiki.gg/wiki/Battery"
+      ]
+    },
+    {
+      "slug": "battery",
+      "title": "Батарея аванпоста",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 95,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Battery"
+      ]
+    },
+    {
+      "slug": "crowbar",
+      "title": "Металлический прут и лом",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 86,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Crowbar"
+      ]
+    },
+    {
+      "slug": "sponge",
+      "title": "Губка и мокрая губка",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 96,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Sponge"
+      ]
+    },
+    {
+      "slug": "syringe",
+      "title": "Шприц",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 89,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Syringe"
+      ]
+    },
+    {
+      "slug": "rubber-gloves",
+      "title": "Резиновые перчатки",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 94,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Rubber_gloves"
+      ]
+    },
+    {
+      "slug": "gas-mask",
+      "title": "Противогаз",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 91,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Gas_mask"
+      ]
+    },
+    {
+      "slug": "amber",
+      "title": "Янтарный медальон",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 104,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Amber"
+      ]
+    },
+    {
+      "slug": "journal",
+      "title": "Странный журнал",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 127,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Journal"
+      ]
+    },
+    {
+      "slug": "feather",
+      "title": "Перо и перьевая ручка",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 110,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Feather"
+      ]
+    },
+    {
+      "slug": "dye",
+      "title": "Бутылочка красителя",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 85,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Ink_bottle"
+      ]
+    },
+    {
+      "slug": "wool",
+      "title": "Шерсть",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 79,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Wool"
+      ]
+    },
+    {
+      "slug": "water-tube",
+      "title": "Пробирка с водой",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 136,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Tube"
+      ]
+    },
+    {
+      "slug": "seed",
+      "title": "Семя Мэйз",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 105,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Seed"
+      ]
+    },
+    {
+      "slug": "die",
+      "title": "Светящийся кубик",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 80,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/George",
+        "https://oneshot.fandom.com/wiki/Refuge"
+      ]
+    },
+    {
+      "slug": "elevator-button",
+      "title": "Самодельная кнопка лифта",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 126,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Button"
+      ]
+    },
+    {
+      "slug": "magnets",
+      "title": "Магниты",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 39,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Items",
+        "https://oneshot.wiki.gg/wiki/Button"
+      ]
+    },
+    {
+      "slug": "metal-can",
+      "title": "Банка из-под кофе",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 37,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3341278483"
+      ]
+    },
+    {
+      "slug": "scissors",
+      "title": "Ножницы",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 39,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Refuge"
+      ]
+    },
+    {
+      "slug": "weird-film",
+      "title": "Странная плёнка",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 103,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Weird_film"
+      ]
+    },
+    {
+      "slug": "refuge-lenses",
+      "title": "Четыре линзы фотоателье",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 100,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Lens_(Refuge)"
+      ]
+    },
+    {
+      "slug": "glitter-glue",
+      "title": "Клей с блёстками",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 46,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Items",
+        "https://oneshot.wiki.gg/wiki/Library_card"
+      ]
+    },
+    {
+      "slug": "photo-of-niko",
+      "title": "Фотографии Нико",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 104,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Photo_of_Niko"
+      ]
+    },
+    {
+      "slug": "library-card",
+      "title": "Библиотечная карточка Кип",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 112,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Library_card"
+      ]
+    },
+    {
+      "slug": "novelty-tshirt",
+      "title": "Сувенирная футболка",
+      "category": "items",
+      "region": "glen",
+      "spoiler": false,
+      "words": 88,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Novelty_T-shirt"
+      ]
+    },
+    {
+      "slug": "dirt",
+      "title": "Мешок земли",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 83,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Dirt"
+      ]
+    },
+    {
+      "slug": "water-pill",
+      "title": "Таблетка для воды",
+      "category": "items",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 82,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Water_pill"
+      ]
+    },
+    {
+      "slug": "clover",
+      "title": "Чёрный клевер",
+      "category": "items",
+      "region": "tower",
+      "spoiler": true,
+      "words": 107,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Clover"
+      ]
+    },
+    {
+      "slug": "memory-disk",
+      "title": "Диск памяти Прототипа",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": true,
+      "words": 50,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Memory_disk"
+      ]
+    },
+    {
+      "slug": "music-box-item",
+      "title": "Музыкальная шкатулка",
+      "category": "items",
+      "region": "glen",
+      "spoiler": true,
+      "words": 97,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Music_box_(item)"
+      ]
+    },
+    {
+      "slug": "solstice-battery",
+      "title": "Зелёная батарея",
+      "category": "items",
+      "region": "glen",
+      "spoiler": true,
+      "words": 26,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Battery"
+      ]
+    },
+    {
+      "slug": "boots-2014",
+      "title": "Ботинки — версия 2014",
+      "category": "items",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 104,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Boots"
+      ]
+    },
+    {
+      "slug": "clippers-unused",
+      "title": "Секатор и маслёнка — вырезанные предметы",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 80,
+      "sources": [
+        "https://oneshot.fandom.com/ru/wiki/Предметы",
+        "https://oneshot.wiki.gg/wiki/Category:Item_files"
+      ]
+    },
+    {
+      "slug": "debug-items",
+      "title": "Отладочные предметы",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 69,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Items",
+        "https://oneshot.wiki.gg/wiki/Pancake_Recipe"
+      ]
+    },
+    {
+      "slug": "unused-keys",
+      "title": "Key 1, Key 2, Key 3",
+      "category": "items",
+      "region": "world",
+      "spoiler": true,
+      "words": 68,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Items"
+      ]
+    },
+    {
+      "slug": "pancake-recipe",
+      "title": "Мамин рецепт",
+      "category": "items",
+      "region": "world",
+      "spoiler": false,
+      "words": 89,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Pancake_Recipe",
+        "https://futurecatgames.itch.io/oneshot-pancake-episode"
+      ]
+    },
+    {
+      "slug": "first-steps",
+      "title": "Первый раз в OneShot",
+      "category": "guides",
+      "region": "world",
+      "spoiler": false,
+      "words": 150,
+      "sources": [
+        "https://store.steampowered.com/app/420530/OneShot/"
+      ]
+    },
+    {
+      "slug": "story-overview",
+      "title": "Сюжет первого путешествия",
+      "category": "story",
+      "region": "world",
+      "spoiler": true,
+      "words": 156,
+      "sources": [
+        "https://en.wikipedia.org/wiki/OneShot"
+      ]
+    },
+    {
+      "slug": "endings",
+      "title": "Все финалы OneShot",
+      "category": "story",
+      "region": "tower",
+      "spoiler": true,
+      "words": 94,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Endings"
+      ]
+    },
+    {
+      "slug": "return-the-sun",
+      "title": "Финал: вернуть солнце",
+      "category": "story",
+      "region": "tower",
+      "spoiler": true,
+      "words": 110,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Endings",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2816536310"
+      ]
+    },
+    {
+      "slug": "return-home",
+      "title": "Финал: вернуть Нико домой",
+      "category": "story",
+      "region": "tower",
+      "spoiler": true,
+      "words": 113,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2816536310"
+      ]
+    },
+    {
+      "slug": "solstice",
+      "title": "Solstice",
+      "category": "story",
+      "region": "world",
+      "spoiler": true,
+      "words": 107,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Solstice"
+      ]
+    },
+    {
+      "slug": "solstice-start",
+      "title": "Как начать Solstice",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": true,
+      "words": 143,
+      "sources": [
+        "https://oneshot.fandom.com/wiki/Solstice",
+        "https://oneshot.wiki.gg/wiki/New_game_plus",
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/Solstice"
+      ]
+    },
+    {
+      "slug": "new-game-plus",
+      "title": "New Game Plus",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": true,
+      "words": 129,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/New_game_plus"
+      ]
+    },
+    {
+      "slug": "solstice-barrens",
+      "title": "Solstice: Пустошь",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": true,
+      "words": 140,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/Solstice"
+      ]
+    },
+    {
+      "slug": "solstice-memory-puzzle",
+      "title": "Терминал памяти Прототипа",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": true,
+      "words": 125,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Memory_disk",
+        "https://gemelog.jp/en/games/oneshot/solstice/",
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/Solstice"
+      ]
+    },
+    {
+      "slug": "solstice-glen",
+      "title": "Solstice: Долина",
+      "category": "guides",
+      "region": "glen",
+      "spoiler": true,
+      "words": 150,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=818111582"
+      ]
+    },
+    {
+      "slug": "solstice-refuge",
+      "title": "Solstice: Убежище",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": true,
+      "words": 165,
+      "sources": [
+        "https://9puz.com/2595-oneshot-guide/"
+      ]
+    },
+    {
+      "slug": "solstice-portals",
+      "title": "Три портала Solstice",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": true,
+      "words": 146,
+      "sources": [
+        "https://gemelog.jp/en/games/oneshot/solstice/"
+      ]
+    },
+    {
+      "slug": "solstice-finale",
+      "title": "Solstice: последняя встреча",
+      "category": "story",
+      "region": "tower",
+      "spoiler": true,
+      "words": 93,
+      "sources": [
+        "https://hunternet93.github.io/OneShot-Dialog-Transcript/dialog.html",
+        "https://media.gdcvault.com/gdc2019/GameNarrativeReview/Kleinman_Erica-Paper.pdf"
+      ]
+    },
+    {
+      "slug": "world-machine",
+      "title": "Мировая машина",
+      "category": "story",
+      "region": "tower",
+      "spoiler": true,
+      "words": 161,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/The_World_Machine"
+      ]
+    },
+    {
+      "slug": "old-world",
+      "title": "Старый мир и план Автора",
+      "category": "story",
+      "region": "world",
+      "spoiler": true,
+      "words": 134,
+      "sources": [
+        "https://media.gdcvault.com/gdc2019/GameNarrativeReview/Kleinman_Erica-Paper.pdf",
+        "https://oneshot.wiki.gg/wiki/World"
+      ]
+    },
+    {
+      "slug": "robots-and-taming",
+      "title": "Роботы и приручение",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 127,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Robots"
+      ]
+    },
+    {
+      "slug": "squares",
+      "title": "Квадраты",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 132,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Squares"
+      ]
+    },
+    {
+      "slug": "phosphor",
+      "title": "Фосфор",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 130,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Phosphor"
+      ]
+    },
+    {
+      "slug": "clover-application",
+      "title": "Приложение с клевером",
+      "category": "mechanics",
+      "region": "tower",
+      "spoiler": true,
+      "words": 135,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Clover_application"
+      ]
+    },
+    {
+      "slug": "memory-mode",
+      "title": "Режим воспоминаний",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": true,
+      "words": 124,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Memory_mode"
+      ]
+    },
+    {
+      "slug": "saving-and-sleep",
+      "title": "Сохранение и сон",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 112,
+      "sources": [
+        "https://store.steampowered.com/app/420530/OneShot/",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3233413085"
+      ]
+    },
+    {
+      "slug": "fast-travel",
+      "title": "Быстрое перемещение",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 141,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Fast_travel"
+      ]
+    },
+    {
+      "slug": "settings-and-controls",
+      "title": "Настройки и управление",
+      "category": "mechanics",
+      "region": "world",
+      "spoiler": false,
+      "words": 133,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Settings"
+      ]
+    },
+    {
+      "slug": "editions",
+      "title": "Издания OneShot",
+      "category": "versions",
+      "region": "world",
+      "spoiler": false,
+      "words": 107,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/OneShot"
+      ]
+    },
+    {
+      "slug": "oneshot-2014",
+      "title": "Oneshot (2014)",
+      "category": "versions",
+      "region": "world",
+      "spoiler": false,
+      "words": 137,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Oneshot_(2014)"
+      ]
+    },
+    {
+      "slug": "oneshot-2016",
+      "title": "OneShot (2016)",
+      "category": "versions",
+      "region": "world",
+      "spoiler": false,
+      "words": 118,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/OneShot_(2016)"
+      ]
+    },
+    {
+      "slug": "world-machine-edition",
+      "title": "World Machine Edition",
+      "category": "versions",
+      "region": "world",
+      "spoiler": false,
+      "words": 119,
+      "sources": [
+        "https://store.steampowered.com/app/2915460/OneShot_World_Machine_Edition/"
+      ]
+    },
+    {
+      "slug": "pancake-episode",
+      "title": "The Pancake Episode",
+      "category": "versions",
+      "region": "world",
+      "spoiler": false,
+      "words": 124,
+      "sources": [
+        "https://futurecatgames.itch.io/oneshot-pancake-episode"
+      ]
+    },
+    {
+      "slug": "achievements",
+      "title": "Все достижения",
+      "category": "achievements",
+      "region": "world",
+      "spoiler": true,
+      "words": 225,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Achievements"
+      ]
+    },
+    {
+      "slug": "oneshot-achievement",
+      "title": "Достижение OneShot",
+      "category": "achievements",
+      "region": "world",
+      "spoiler": false,
+      "words": 143,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3341278483"
+      ]
+    },
+    {
+      "slug": "wme-collectibles",
+      "title": "Коллекции World Machine Edition",
+      "category": "achievements",
+      "region": "world",
+      "spoiler": false,
+      "words": 200,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Collectibles",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3340817742",
+        "https://oneshot.wiki.gg/wiki/OneShot_(World_Machine_Edition)"
+      ]
+    },
+    {
+      "slug": "secret-ram-club",
+      "title": "Секретный RAM Club",
+      "category": "secrets",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 83,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=816553060"
+      ]
+    },
+    {
+      "slug": "penguin-room",
+      "title": "Комната Hello Penguin",
+      "category": "secrets",
+      "region": "refuge",
+      "spoiler": true,
+      "words": 108,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=921477589"
+      ]
+    },
+    {
+      "slug": "music-and-soundtrack",
+      "title": "Музыка OneShot",
+      "category": "music",
+      "region": "world",
+      "spoiler": false,
+      "words": 127,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Soundtrack",
+        "https://nightmargin.bandcamp.com/album/oneshot-ost"
+      ]
+    },
+    {
+      "slug": "leitmotifs",
+      "title": "Повторяющиеся музыкальные темы",
+      "category": "music",
+      "region": "world",
+      "spoiler": false,
+      "words": 126,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Leitmotifs"
+      ]
+    },
+    {
+      "slug": "world",
+      "title": "Карта мира",
+      "category": "locations",
+      "region": "world",
+      "spoiler": false,
+      "words": 126,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/World"
+      ]
+    },
+    {
+      "slug": "starting-house",
+      "title": "Начальный дом",
+      "category": "locations",
+      "region": "world",
+      "spoiler": false,
+      "words": 149,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Starting_house",
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/Beginning"
+      ]
+    },
+    {
+      "slug": "barrens",
+      "title": "Пустошь",
+      "category": "locations",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 183,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/The_Barrens"
+      ]
+    },
+    {
+      "slug": "glen",
+      "title": "Долина",
+      "category": "locations",
+      "region": "glen",
+      "spoiler": false,
+      "words": 182,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Glen"
+      ]
+    },
+    {
+      "slug": "refuge",
+      "title": "Убежище",
+      "category": "locations",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 182,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Refuge"
+      ]
+    },
+    {
+      "slug": "tower",
+      "title": "Башня",
+      "category": "locations",
+      "region": "tower",
+      "spoiler": false,
+      "words": 111,
+      "sources": [
+        "https://oneshot.wiki.gg/wiki/Tower"
+      ]
+    },
+    {
+      "slug": "guide-barrens",
+      "title": "Прохождение Пустоши",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 153,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheBarrens"
+      ]
+    },
+    {
+      "slug": "guide-glen",
+      "title": "Прохождение Долины",
+      "category": "guides",
+      "region": "glen",
+      "spoiler": false,
+      "words": 155,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheGlen"
+      ]
+    },
+    {
+      "slug": "guide-refuge",
+      "title": "Прохождение Убежища",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 172,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheRefuge",
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheRefugeSurface"
+      ]
+    },
+    {
+      "slug": "guide-tower",
+      "title": "Прохождение Башни",
+      "category": "guides",
+      "region": "tower",
+      "spoiler": false,
+      "words": 149,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheTower"
+      ]
+    },
+    {
+      "slug": "safe-puzzle",
+      "title": "Сейф в Пустоши",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 82,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=816687072"
+      ]
+    },
+    {
+      "slug": "alula-puzzle",
+      "title": "Как освободить Алулу",
+      "category": "guides",
+      "region": "glen",
+      "spoiler": false,
+      "words": 95,
+      "sources": [
+        "https://gemelog.jp/en/games/oneshot/walkthrough/"
+      ]
+    },
+    {
+      "slug": "elevator-puzzle",
+      "title": "Лифт и странная плёнка",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 116,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=1134657947",
+        "https://steamcommunity.com/app/420530/discussions/1/1652169858542282778/"
+      ]
+    },
+    {
+      "slug": "camera-puzzle",
+      "title": "Фотокабина: порядок линз",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 98,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=1134657947"
+      ]
+    },
+    {
+      "slug": "maize-quest",
+      "title": "Семя Мэйз: побочная история",
+      "category": "guides",
+      "region": "world",
+      "spoiler": false,
+      "words": 76,
+      "sources": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=816553060"
+      ]
+    },
+    {
+      "slug": "barrens-hints",
+      "title": "Застряли в Пустоши?",
+      "category": "guides",
+      "region": "barrens",
+      "spoiler": false,
+      "words": 46,
+      "sources": [
+        "https://www.neoseeker.com/oneshot-2016/walkthrough/TheBarrens"
+      ]
+    },
+    {
+      "slug": "factory-puzzle",
+      "title": "Фабрика: пять цветных ламп",
+      "category": "guides",
+      "region": "refuge",
+      "spoiler": false,
+      "words": 125,
+      "sources": [
+        "https://irohakaede.seesaa.net/article/460723394.html",
+        "https://gist.github.com/rkevin-arch/77fc4949ae5ccd407c372251ddcfb279"
+      ]
+    },
+    {
+      "slug": "ram-puzzle",
+      "title": "Бараны пастушки",
+      "category": "guides",
+      "region": "glen",
+      "spoiler": false,
+      "words": 106,
+      "sources": [
+        "https://steamcommunity.com/app/420530/discussions/0/4034727918502570890/",
+        "https://oneshot.wiki.gg/wiki/Shepherd"
+      ]
+    }
+  ]
+}

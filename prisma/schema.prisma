@@ -1,0 +1,71 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  user
+  admin
+}
+
+model User {
+  id           Int       @id @default(autoincrement())
+  email        String    @unique
+  name         String
+  role         Role      @default(user)
+  passwordHash String
+  createdAt    DateTime  @default(now())
+  articles     Article[]
+  comments     Comment[]
+}
+
+model Category {
+  id          Int       @id @default(autoincrement())
+  slug        String    @unique
+  name        String    @unique
+  description String
+  articles    Article[]
+}
+
+model Article {
+  id         Int       @id @default(autoincrement())
+  slug       String    @unique
+  title      String
+  subtitle   String
+  excerpt    String
+  content    String
+  image      String?
+  region     String    @default("world")
+  spoiler    Boolean   @default(false)
+  sourceUrl  String
+  sources    Json      @default("[]")
+  aliases    String[]  @default([])
+  tags       String[]  @default([])
+  seedHash   String?   @db.VarChar(64)
+  categoryId Int
+  category   Category  @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  authorId   Int
+  author     User      @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  comments   Comment[]
+
+  @@index([categoryId, region])
+  @@index([spoiler])
+}
+
+model Comment {
+  id        Int      @id @default(autoincrement())
+  body      String
+  articleId Int
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  authorId  Int
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([articleId, createdAt])
+}

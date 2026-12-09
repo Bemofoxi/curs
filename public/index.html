@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Фанатский справочник по OneShot: персонажи, локации, предметы и бережные подсказки для первого путешествия.">
+  <meta name="theme-color" content="#111128">
+  <title>OneShot — Полевой справочник</title>
+  <link rel="icon" href="/assets/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=2.0.0">
+  <link rel="stylesheet" href="/encyclopedia.css?v=2.0.0">
+  <link rel="preload" href="/assets/fonts/Tiny5.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/oneshot.css?v=3.0.0">
+  <script type="module" src="/app.js?v=3.0.0"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="site-frame">
+    <header class="masthead">
+      <a class="mast-brand" href="/" aria-label="OneShot Wiki — главная"><img src="/assets/logo.png" alt="OneShot" width="300" height="97"><span>РУССКАЯ ФАНАТСКАЯ ВИКИ</span></a>
+      <div class="mast-worlds" aria-hidden="true"><img src="/assets/scene-0.jpg" alt=""><img src="/assets/scene-4.jpg" alt=""><img src="/assets/scene-3.jpg" alt=""></div>
+      <span class="mast-label">Пустошь · Долина · Убежище</span>
+    </header>
+    <nav class="world-tabs" aria-label="Быстрые разделы"><a href="/">Главная</a><a href="/category/guides">Прохождение</a><a href="/category/characters">Персонажи</a><a href="/category/items">Предметы</a><a href="/category/story">Сюжет и Solstice</a><a href="/category/achievements">Достижения</a><a href="/all">Все страницы</a></nav>
+    <div class="site-workspace">
+  <aside class="sidebar" id="sidebar" aria-label="Навигация по вики">
+    <a class="brand" href="/" aria-label="OneShot — Главная"><img src="/assets/sun.svg" alt="" width="20" height="26"><span>Меню вики</span></a>
+    <nav id="navigation"></nav>
+    <div class="sidebar-bottom"><img src="/assets/niko.png" alt="Нико" width="48" height="48"><p>Не забудь солнце.<small>И загляни в карманы.</small></p></div>
+    <a class="about-link" href="/about">О вики и источники</a>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <form id="search-form" role="search"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" name="q" placeholder="Поиск по вики" aria-label="Поиск по вики" maxlength="100"><kbd>/</kbd></label></form>
+      <button class="spoiler-switch" id="spoiler-toggle" role="switch" aria-checked="false"><span class="switch-track"><span></span></span>Спойлеры</button>
+      <div id="account"></div>
+    </header>
+    <main id="main" tabindex="-1"><div class="loading">Зажигаем свет…</div></main>
+    <footer class="footer"><a href="/">OneShot Wiki</a><span>Неофициальный справочник · Future Cat / OneShot</span><a href="/about">Источники и права</a></footer>
+  </div>
+  </div>
+  </div>
+  <dialog id="modal"><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

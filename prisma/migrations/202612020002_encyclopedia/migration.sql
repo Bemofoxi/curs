@@ -1,0 +1,6 @@
+ALTER TABLE "Article"
+ADD COLUMN "sources" JSONB NOT NULL DEFAULT '[]',
+ADD COLUMN "aliases" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],
+ADD COLUMN "tags" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],
+ADD COLUMN "seedHash" VARCHAR(64);
+CREATE INDEX "Article_spoiler_idx" ON "Article"("spoiler");

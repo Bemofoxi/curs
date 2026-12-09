@@ -1,0 +1,13 @@
+import { articles,categories,itemRecipes } from '../prisma/content.js';
+import { mkdirSync,writeFileSync } from 'node:fs';
+const sources=[...new Map(articles.flatMap(a=>a.sources).map(s=>[s.url,s])).values()].sort((a,b)=>a.url.localeCompare(b.url));
+const report={
+  date:'2026-12-02',articles:articles.length,words:articles.reduce((n,a)=>n+a.content.split(/\s+/).filter(Boolean).length,0),sources:sources.length,recipes:itemRecipes.length,
+  categories:categories.map(c=>({slug:c.slug,name:c.name,total:articles.filter(a=>a.category===c.slug).length,spoilers:articles.filter(a=>a.category===c.slug&&a.spoiler).length})),
+  bibliography:sources,
+  pages:articles.map(a=>({slug:a.slug,title:a.title,category:a.category,region:a.region,spoiler:a.spoiler,words:a.content.split(/\s+/).filter(Boolean).length,sources:a.sources.map(s=>s.url)})),
+};
+mkdirSync('docs/research',{recursive:true});
+writeFileSync('docs/research/coverage.json',JSON.stringify(report,null,2)+'\n');
+writeFileSync('docs/research/index.md',`# Охват исследования OneShot\n\nДата: 2 декабря 2026 года. В каталоге ${report.articles} страниц, около ${report.words.toLocaleString('ru-RU')} слов, ${report.sources} уникальных адресов источников и ${report.recipes} сочетание предметов/применение к окружению.\n\n| Раздел | Страниц | Полностью скрытых по спойлерам |\n| --- | --- | --- |\n${report.categories.map(c=>`| ${c.name} | ${c.total} | ${c.spoilers} |`).join('\n')}\n\n## Что исследовано\n\n- [Персонажи: матрица](characters.md) — основные и второстепенные герои, упоминаемые лица и группы NPC.\n- [Предметы: состояния и комбинации](items.md) — ремейк/WME, Solstice, отличия 2014, вырезанные предметы отдельно.\n- [Сюжет, версии и системы](story.md) — первый маршрут, финалы, последовательный Solstice, достижения и коллекции.\n- [Локации и решения](world.md) — каждый крупный регион с внутренними ориентирами и обязательные загадки.\n\nЭто исследование источников, а не заявление о ручном прохождении установленной игры. Пересказы написаны для этого проекта, с указанием страниц сверки. Каждый декоративный объект, каждая реплика и каждая версия технического бага не заявляются как полностью описанные. Для WME указан состав коллекций и основные условия; отдельного атласа каждой координаты нет.\n\n## Все страницы\n\n${report.categories.map(c=>`### ${c.name}\n\n`+report.pages.filter(p=>p.category===c.slug).map(p=>`- ${p.title} — \`${p.slug}\`${p.spoiler?' (спойлеры)':''}`).join('\n')).join('\n\n')}\n\n## Источники\n\n${sources.map(s=>`- [${s.title}](${s.url})`).join('\n')}\n`);
+console.log(`${report.articles} страниц · ${report.words} слов · ${report.sources} источника · ${report.recipes} сочетание.`);
