@@ -13,7 +13,7 @@ const main = $('#main');
 const modal = $('#modal');
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const readLocal = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
-const writeLocal = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+const writeLocal = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { } };
 const storedSaved = readLocal('oneshot.saved', []);
 const storedRead = readLocal('oneshot.read', []);
 const state = { categories: [], allItems: [], items: [], cache: new Map(), revealed: new Set(), user: null, spoilers: readLocal('oneshot.spoilers', false) === true, saved: new Set(Array.isArray(storedSaved) ? storedSaved.filter(x => typeof x === 'string') : []), read: new Set(Array.isArray(storedRead) ? storedRead.filter(x => typeof x === 'string') : []), article: null, comments: [], request: 0, online: true };
@@ -88,35 +88,35 @@ function renderNavigation() {
     else link.removeAttribute('aria-current');
   }
   const nav = (href, label, name, count = '') => `<a class="nav-link${current === href ? ' active' : ''}"${current === href ? ' aria-current="page"' : ''} href="${href}">${icon(name)}<span>${escape(label)}</span>${count !== '' ? `<span class="nav-count">${count}</span>` : ''}</a>`;
-  $('#navigation').innerHTML = nav('/', 'Главная', 'home') + nav('/all', 'Указатель вики', 'book', state.allItems.length) + '<div class="nav-group">Энциклопедия</div>' + state.categories.map(c => nav(`/category/${c.slug}`, c.name, categoryIcons[c.slug], categoryCounts(state.allItems,c.slug).total)).join('') + '<div class="nav-group">Твоя дорога</div>' + nav('/bookmarks', 'Закладки', 'save', state.saved.size) + nav('/history','Прочитанное','book',state.read.size) + `<button class="nav-link" data-action="random">${icon('random')}Случайная статья</button>` + (isAdmin() ? '<div class="nav-group">Мастерская</div>' + nav('/editor', 'Редактор вики', 'edit') : '');
+  $('#navigation').innerHTML = nav('/', 'Главная', 'home') + nav('/all', 'Указатель вики', 'book', state.allItems.length) + '<div class="nav-group">Энциклопедия</div>' + state.categories.map(c => nav(`/category/${c.slug}`, c.name, categoryIcons[c.slug], categoryCounts(state.allItems, c.slug).total)).join('') + '<div class="nav-group">Твоя дорога</div>' + nav('/bookmarks', 'Закладки', 'save', state.saved.size) + nav('/history', 'Прочитанное', 'book', state.read.size) + `<button class="nav-link" data-action="random">${icon('random')}Случайная статья</button>` + (isAdmin() ? '<div class="nav-group">Мастерская</div>' + nav('/editor', 'Редактор вики', 'edit') : '');
   $('#account').innerHTML = state.user ? `<button class="login-button account-name" data-action="account">${escape(state.user.name)}</button>` : '<button class="login-button" data-action="login">Войти</button>';
   $('#spoiler-toggle').setAttribute('aria-checked', String(state.spoilers));
 }
 function art(a, className = '') {
-  if (!a.image) return `<span class="fallback-art ${className}">${a.category?.slug==='items'?itemIcon(a.slug):icon(categoryIcons[a.category?.slug] || 'book')}</span>`;
+  if (!a.image) return `<span class="fallback-art ${className}">${a.category?.slug === 'items' ? itemIcon(a.slug) : icon(categoryIcons[a.category?.slug] || 'book')}</span>`;
   return `<img src="${escape(a.image)}" alt="${escape(a.title)}" class="${a.image.includes('scene-') ? 'scene' : 'portrait'} ${className}" loading="lazy">`;
 }
 function card(a) {
-  const locked=a.spoiler&&!state.spoilers;
-  return `<a class="article-card${locked?' is-locked':''}" href="/article/${a.slug}"><div class="card-art">${locked?'<span class="lock-symbol" aria-hidden="true">◇</span>':art(a)}</div><div class="card-content"><div class="card-meta">${escape(a.category.name)}${a.spoiler ? ' · <span class="spoiler-badge">СПОЙЛЕРЫ</span>' : ''}</div><h2>${escape(a.title)}</h2><p>${locked?'Сюжетные подробности скрыты. Откройте страницу, чтобы увидеть предупреждение.':escape(a.excerpt)}</p></div><div class="card-bottom"><span>${escape(regions[a.region]?.name || 'Мир')}</span><span>${state.read.has(a.slug)?'Прочитано':entries(a._count.comments)}</span></div></a>`;
+  const locked = a.spoiler && !state.spoilers;
+  return `<a class="article-card${locked ? ' is-locked' : ''}" href="/article/${a.slug}"><div class="card-art">${locked ? '<span class="lock-symbol" aria-hidden="true">◇</span>' : art(a)}</div><div class="card-content"><div class="card-meta">${escape(a.category.name)}${a.spoiler ? ' · <span class="spoiler-badge">СПОЙЛЕРЫ</span>' : ''}</div><h2>${escape(a.title)}</h2><p>${locked ? 'Сюжетные подробности скрыты. Откройте страницу, чтобы увидеть предупреждение.' : escape(a.excerpt)}</p></div><div class="card-bottom"><span>${escape(regions[a.region]?.name || 'Мир')}</span><span>${state.read.has(a.slug) ? 'Прочитано' : entries(a._count.comments)}</span></div></a>`;
 }
 function renderHome() {
-  renderHomeView({state,main,breadcrumb,escape,art,regions,icon});
+  renderHomeView({ state, main, breadcrumb, escape, art, regions, icon });
 }
-function renderCatalog(kind,value) {
-  if (!renderCatalogView({state,kind,value,escape,main,breadcrumb,card,art,isAdmin,regions})) renderNotFound();
+function renderCatalog(kind, value) {
+  if (!renderCatalogView({ state, kind, value, escape, main, breadcrumb, card, art, isAdmin, regions })) renderNotFound();
 }
-function markdown(text,slug='') {
-  return articleMarkdown(text,{slug,spoilers:state.spoilers,revealed:state.revealed,parse:content=>marked.parse(content,{breaks:false}),sanitize:html=>DOMPurify.sanitize(html,{USE_PROFILES:{html:true},FORBID_TAGS:['img','style','form','input','button','iframe'],FORBID_ATTR:['style']}),escape});
+function markdown(text, slug = '') {
+  return articleMarkdown(text, { slug, spoilers: state.spoilers, revealed: state.revealed, parse: content => marked.parse(content, { breaks: false }), sanitize: html => DOMPurify.sanitize(html, { USE_PROFILES: { html: true }, FORBID_TAGS: ['img', 'style', 'form', 'input', 'button', 'iframe'], FORBID_ATTR: ['style'] }), escape });
 }
 function renderArticle(a) {
-  state.article=a;
-  main.dataset.region=a.region;
-  state.cache.set(a.slug,a);
-  const opened=renderArticleView({a,state,main,escape,breadcrumb,art,regions,isAdmin,date,markdown});
-  if(opened){
+  state.article = a;
+  main.dataset.region = a.region;
+  state.cache.set(a.slug, a);
+  const opened = renderArticleView({ a, state, main, escape, breadcrumb, art, regions, isAdmin, date, markdown });
+  if (opened) {
     state.read.add(a.slug);
-    writeLocal('oneshot.read',[...state.read]);
+    writeLocal('oneshot.read', [...state.read]);
     loadComments(a.id);
   }
   renderNavigation();
@@ -149,7 +149,7 @@ function editorModal(a = null) {
   if (!isAdmin()) return authModal();
   const isNew = !a;
   a ||= { title: '', subtitle: '', slug: '', excerpt: '', content: '', categoryId: state.categories[0].id, region: 'world', sourceUrl: 'https://hunternet93.github.io/OneShot-Dialog-Transcript/dialog.html', image: null, spoiler: false };
-  openModal(`${modalHeader(isNew ? 'Новая страница' : 'Редактирование статьи', 'Коротко, понятно и с источником.')}<form id="editor-form" data-id="${isNew ? '' : a.id}"><div class="editor-grid">${field('title','Название',a.title,'required minlength="2" maxlength="100"')}${field('subtitle','Подзаголовок',a.subtitle,'required maxlength="100"')}${field('slug','Адрес страницы',a.slug,'required pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="80"')}<label class="field">Раздел<select name="categoryId">${state.categories.map(c => `<option value="${c.id}"${c.id === a.categoryId ? ' selected' : ''}>${escape(c.name)}</option>`).join('')}</select></label><label class="field">Регион<select name="region">${Object.entries(regions).map(([key,r]) => `<option value="${key}"${key === a.region ? ' selected' : ''}>${r.name}</option>`).join('')}</select></label>${field('image','Изображение из /assets/',a.image || '','placeholder="/assets/niko.png"')}<label class="field full">Короткое описание<textarea name="excerpt" required minlength="10" maxlength="500" rows="2">${escape(a.excerpt)}</textarea></label><label class="field full">Статья в Markdown<textarea name="content" required minlength="20" maxlength="50000" rows="12">${escape(a.content)}</textarea><small>## Заголовок, **выделение**, [текст](/article/slug), списки через дефис. HTML очищается.</small></label><div class="full">${field('sourceUrl','Источник (HTTPS)',a.sourceUrl,'type="url" required maxlength="1000"')}</div></div><label class="check-field"><input name="spoiler" type="checkbox"${a.spoiler ? ' checked' : ''}>В статье есть сюжетные спойлеры</label><p class="error-message" data-form-error></p><div class="editor-actions"><button type="button" class="button ghost" data-action="close-modal">Отмена</button><button type="submit" class="button primary">Сохранить страницу</button></div></form>`, 'editor-dialog');
+  openModal(`${modalHeader(isNew ? 'Новая страница' : 'Редактирование статьи', 'Коротко, понятно и с источником.')}<form id="editor-form" data-id="${isNew ? '' : a.id}"><div class="editor-grid">${field('title', 'Название', a.title, 'required minlength="2" maxlength="100"')}${field('subtitle', 'Подзаголовок', a.subtitle, 'required maxlength="100"')}${field('slug', 'Адрес страницы', a.slug, 'required pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="80"')}<label class="field">Раздел<select name="categoryId">${state.categories.map(c => `<option value="${c.id}"${c.id === a.categoryId ? ' selected' : ''}>${escape(c.name)}</option>`).join('')}</select></label><label class="field">Регион<select name="region">${Object.entries(regions).map(([key, r]) => `<option value="${key}"${key === a.region ? ' selected' : ''}>${r.name}</option>`).join('')}</select></label>${field('image', 'Изображение из /assets/', a.image || '', 'placeholder="/assets/niko.png"')}<label class="field full">Короткое описание<textarea name="excerpt" required minlength="10" maxlength="500" rows="2">${escape(a.excerpt)}</textarea></label><label class="field full">Статья в Markdown<textarea name="content" required minlength="20" maxlength="50000" rows="12">${escape(a.content)}</textarea><small>## Заголовок, **выделение**, [текст](/article/slug), списки через дефис. HTML очищается.</small></label><div class="full">${field('sourceUrl', 'Источник (HTTPS)', a.sourceUrl, 'type="url" required maxlength="1000"')}</div></div><label class="check-field"><input name="spoiler" type="checkbox"${a.spoiler ? ' checked' : ''}>В статье есть сюжетные спойлеры</label><p class="error-message" data-form-error></p><div class="editor-actions"><button type="button" class="button ghost" data-action="close-modal">Отмена</button><button type="submit" class="button primary">Сохранить страницу</button></div></form>`, 'editor-dialog');
 }
 function renderEditor() {
   document.title = 'Редактор вики — OneShot';
@@ -167,18 +167,18 @@ function renderNotFound(message = 'Этой страницы здесь нет')
   document.title = 'Страница не найдена — OneShot';
   main.innerHTML = `${breadcrumb('Потерянная страница')}<div class="empty-state"><img src="/assets/niko.png" alt=""><h2>${escape(message)}</h2><p>Кажется, мы немного сбились с пути.</p><a href="/" class="button">Вернуться на главную</a></div>`;
 }
-function renderMap(){mapView({state,main,breadcrumb,escape});}
-function renderFactory(){
-  if(!state.factory){const stored=readLocal('oneshot.factory',[]);state.factory={guess:[0,0,0,0,0],attempts:Array.isArray(stored)?stored.filter(validAttempt).slice(0,10):[],error:''};}
-  renderFactoryHelper({state,main,breadcrumb,escape});
+function renderMap() { mapView({ state, main, breadcrumb, escape }); }
+function renderFactory() {
+  if (!state.factory) { const stored = readLocal('oneshot.factory', []); state.factory = { guess: [0, 0, 0, 0, 0], attempts: Array.isArray(stored) ? stored.filter(validAttempt).slice(0, 10) : [], error: '' }; }
+  renderFactoryHelper({ state, main, breadcrumb, escape });
 }
-async function renderRecipes(){
-  if(!state.recipes)state.recipes=(await api('/recipes')).items;
-  if(location.pathname==='/recipes')recipesView({state,recipes:state.recipes,main,breadcrumb,escape,regions});
+async function renderRecipes() {
+  if (!state.recipes) state.recipes = (await api('/recipes')).items;
+  if (location.pathname === '/recipes') recipesView({ state, recipes: state.recipes, main, breadcrumb, escape, regions });
 }
 async function refreshIndex() {
   state.allItems = await allArticles('', true);
-  state.items = visibleArticles(state.allItems,state.spoilers);
+  state.items = visibleArticles(state.allItems, state.spoilers);
   state.cache.clear();
 }
 async function allArticles(q = '', spoilers = state.spoilers) {
@@ -201,7 +201,7 @@ async function renderRoute() {
   try {
     if (path.startsWith('/article/')) {
       main.innerHTML = '<div class="loading">Открываем запись…</div>';
-      const slug=path.slice(9);
+      const slug = path.slice(9);
       const a = state.cache.get(slug) || await api(`/articles/by-slug/${encodeURIComponent(slug)}`);
       if (request !== state.request) return;
       renderArticle(a);
@@ -233,7 +233,7 @@ async function setSpoilers(enabled) {
   state.spoilers = enabled;
   writeLocal('oneshot.spoilers', enabled);
   state.revealed.clear();
-  state.items=visibleArticles(state.allItems,enabled);
+  state.items = visibleArticles(state.allItems, enabled);
   renderNavigation();
   await renderRoute();
   toast(enabled ? 'Спойлеры открыты.' : 'Спойлеры скрыты. Закрытые страницы отмечены в указателе.');
@@ -279,20 +279,20 @@ document.addEventListener('click', async event => {
     }
     if (action === 'enable-spoilers') await setSpoilers(true);
     if (action === 'toggle-spoilers') await setSpoilers(!state.spoilers);
-    if (action === 'reveal-recipes'){state.recipesRevealed=true;await renderRecipes();}
-    if(target.hasAttribute('data-lamp')){const i=Number(target.dataset.lamp);state.factory.guess[i]=(state.factory.guess[i]+1)%4;renderFactory();}
-    if(action==='suggest-factory'){state.factory.guess=[...suggestGuess(candidatesFor(state.factory.attempts))];renderFactory();}
-    if(action==='reset-factory'){state.factory={guess:[0,0,0,0,0],attempts:[],error:''};writeLocal('oneshot.factory',[]);renderFactory();}
-    if(action==='undo-factory'){state.factory.attempts.pop();state.factory.error='';writeLocal('oneshot.factory',state.factory.attempts);renderFactory();}
+    if (action === 'reveal-recipes') { state.recipesRevealed = true; await renderRecipes(); }
+    if (target.hasAttribute('data-lamp')) { const i = Number(target.dataset.lamp); state.factory.guess[i] = (state.factory.guess[i] + 1) % 4; renderFactory(); }
+    if (action === 'suggest-factory') { state.factory.guess = [...suggestGuess(candidatesFor(state.factory.attempts))]; renderFactory(); }
+    if (action === 'reset-factory') { state.factory = { guess: [0, 0, 0, 0, 0], attempts: [], error: '' }; writeLocal('oneshot.factory', []); renderFactory(); }
+    if (action === 'undo-factory') { state.factory.attempts.pop(); state.factory.error = ''; writeLocal('oneshot.factory', state.factory.attempts); renderFactory(); }
     if (action === 'copy-link') {
       await navigator.clipboard.writeText(location.href);
       toast('Ссылка на страницу скопирована.');
     }
     if (target.hasAttribute('data-reveal-part') && state.article) {
-      const scroll=window.scrollY;
+      const scroll = window.scrollY;
       state.revealed.add(`${state.article.slug}:${target.dataset.revealPart}`);
       renderArticle(state.article);
-      window.scrollTo(0,scroll);
+      window.scrollTo(0, scroll);
     }
     if (action === 'new-article') editorModal();
     if (action === 'edit-article') editorModal(state.article);
@@ -322,17 +322,17 @@ document.addEventListener('click', async event => {
 });
 document.addEventListener('submit', async event => {
   const form = event.target;
-  if (!['auth-form','search-form','within-form','factory-form','editor-form','comment-form','edit-comment-form'].includes(form.id)) return;
+  if (!['auth-form', 'search-form', 'within-form', 'factory-form', 'editor-form', 'comment-form', 'edit-comment-form'].includes(form.id)) return;
   event.preventDefault();
   const data = Object.fromEntries(new FormData(form));
   if (form.id === 'search-form') { navigate(`/search?q=${encodeURIComponent(data.q.trim())}`); return; }
-  if (form.id === 'within-form') { updateQuery('within',data.within.trim());return; }
-  if(form.id==='factory-form'){
-    const attempt={guess:[...state.factory.guess],score:Number(data.score)};
-    const attempts=[...state.factory.attempts,attempt];
-    if(!candidatesFor(attempts).length)state.factory.error='Этот ответ противоречит предыдущим. Проверьте цвета, число совпадений или начните новую загадку.';
-    else{state.factory.attempts=attempts;state.factory.error='';writeLocal('oneshot.factory',attempts);}
-    renderFactory();return;
+  if (form.id === 'within-form') { updateQuery('within', data.within.trim()); return; }
+  if (form.id === 'factory-form') {
+    const attempt = { guess: [...state.factory.guess], score: Number(data.score) };
+    const attempts = [...state.factory.attempts, attempt];
+    if (!candidatesFor(attempts).length) state.factory.error = 'Этот ответ противоречит предыдущим. Проверьте цвета, число совпадений или начните новую загадку.';
+    else { state.factory.attempts = attempts; state.factory.error = ''; writeLocal('oneshot.factory', attempts); }
+    renderFactory(); return;
   }
   const submit = $('[type="submit"]', form);
   const errorBox = $('[data-form-error]', form);
@@ -363,17 +363,17 @@ $('#menu-toggle').addEventListener('click', () => {
   const open = $('#sidebar').classList.toggle('open');
   $('#menu-toggle').setAttribute('aria-expanded', String(open));
   if (open) {
-    const toolbarTop=$('.topbar').getBoundingClientRect().top;
-    if (toolbarTop>0) window.scrollTo({top:window.scrollY+toolbarTop,behavior:'instant'});
+    const toolbarTop = $('.topbar').getBoundingClientRect().top;
+    if (toolbarTop > 0) window.scrollTo({ top: window.scrollY + toolbarTop, behavior: 'instant' });
   }
 });
 document.addEventListener('keydown', event => {
-  if (event.key === '/' && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName) && !modal.open) { event.preventDefault(); $('#search').focus(); }
-  if (event.key === 'Escape') { $('#sidebar').classList.remove('open'); $('#menu-toggle').setAttribute('aria-expanded','false'); }
+  if (event.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName) && !modal.open) { event.preventDefault(); $('#search').focus(); }
+  if (event.key === 'Escape') { $('#sidebar').classList.remove('open'); $('#menu-toggle').setAttribute('aria-expanded', 'false'); }
 });
 modal.addEventListener('click', event => { if (event.target === modal) { const rect = modal.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) modal.close(); } });
 window.addEventListener('popstate', renderRoute);
-document.addEventListener('change',event=>{if(event.target.dataset.query)updateQuery(event.target.dataset.query,event.target.value);});
+document.addEventListener('change', event => { if (event.target.dataset.query) updateQuery(event.target.dataset.query, event.target.value); });
 try {
   const [categories, user] = await Promise.all([api('/categories'), api('/auth/me').catch(error => { if (error.status !== 401) console.warn(error.message); return null; })]);
   state.categories = categories; state.user = user;

@@ -10,8 +10,8 @@ import { itemRecipes } from '../../prisma/expanded/items.js';
 
 export const api = Router();
 const authLimit = rateLimit({ windowMs: 15 * 60 * 1000, limit: 40, standardHeaders: 'draft-8', legacyHeaders: false, message: { error: 'Слишком много попыток входа. Повторите через 15 минут.' } });
-api.get('/health', async (req, res) => { await db.$queryRaw`SELECT 1`; res.json({ status: 'ok', database: 'PostgreSQL', application:'oneshot-wiki' }); });
-api.get('/recipes', (req,res) => res.json({items:itemRecipes}));
+api.get('/health', async (req, res) => { await db.$queryRaw`SELECT 1`; res.json({ status: 'ok', database: 'PostgreSQL', application: 'oneshot-wiki' }); });
+api.get('/recipes', (req, res) => res.json({ items: itemRecipes }));
 api.post('/auth/register', authLimit, validate(registerSchema), auth.register);
 api.post('/auth/login', authLimit, validate(loginSchema), auth.login);
 api.post('/auth/logout', auth.logout);
